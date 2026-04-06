@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "name": "Recovery Strong Tee",
+    "description": "Comfortable cotton t-shirt with inspiring recovery message. Perfect for daily wear and showing your strength.",
+    "price": 24.99,
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=400&fit=crop",
+    "gender": "Men",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "bestSeller": true,
+    "category": "t-shirts"
+  },
+  {
+    "id": 2,
+    "name": "Eccentric Vibes Hoodie",
+    "description": "Cozy hoodie with unique eccentric design. Stand out from the crowd with this bold statement piece.",
+    "price": 49.99,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=400&fit=crop",
+    "gender": "Women",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "bestSeller": true,
+    "category": "hoodies"
+  },
+  {
+    "id": 3,
+    "name": "Journey Tank Top",
+    "description": "Lightweight tank top celebrating the recovery journey. Perfect for workouts or casual wear.",
+    "price": 19.99,
+    "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=400&h=400&fit=crop",
+    "gender": "Women",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "bestSeller": false,
+    "category": "tank-tops"
+  },
+  {
+    "id": 4,
+    "name": "Bold Recovery Sweatshirt",
+    "description": "Premium sweatshirt with bold recovery-themed graphics. Comfort meets inspiration.",
+    "price": 39.99,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=400&fit=crop",
+    "gender": "Men",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "bestSeller": true,
+    "category": "sweatshirts"
+  },
+  {
+    "id": 5,
+    "name": "Unique Style Dress",
+    "description": "Eccentric dress design that celebrates individuality. Perfect for making a statement.",
+    "price": 54.99,
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=400&fit=crop",
+    "gender": "Women",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "bestSeller": false,
+    "category": "dresses"
+  },
+  {
+    "id": 6,
+    "name": "Recovery Warrior Polo",
+    "description": "Professional polo shirt with subtle recovery messaging. Great for work or casual occasions.",
+    "price": 34.99,
+    "image": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=400&h=400&fit=crop",
+    "gender": "Men",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "bestSeller": true,
+    "category": "polos"
+  },
+  {
+    "id": 7,
+    "name": "Little Warrior Tee",
+    "description": "Adorable children's t-shirt with positive messaging. Soft, comfortable, and inspiring.",
+    "price": 16.99,
+    "image": "https://images.unsplash.com/photo-1503919545889-aef636e10ad4?w=400&h=400&fit=crop",
+    "gender": "Children",
+    "sizes": ["2T", "4T", "6", "8", "10", "12"],
+    "bestSeller": true,
+    "category": "t-shirts"
+  },
+  {
+    "id": 8,
+    "name": "Eccentric Spirit Cardigan",
+    "description": "Unique cardigan with eccentric patterns. Layer up with style and personality.",
+    "price": 59.99,
+    "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&h=400&fit=crop",
+    "gender": "Women",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "bestSeller": false,
+    "category": "cardigans"
+  },
+  {
+    "id": 9,
+    "name": "Strength Graphic Tee",
+    "description": "Bold graphic tee celebrating inner strength. Made from premium cotton for lasting comfort.",
+    "price": 26.99,
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=400&fit=crop",
+    "gender": "Men",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "bestSeller": true,
+    "category": "t-shirts"
+  },
+  {
+    "id": 10,
+    "name": "Little Explorer Hoodie",
+    "description": "Cozy children's hoodie with fun, eccentric design. Perfect for little adventurers.",
+    "price": 29.99,
+    "image": "https://images.unsplash.com/photo-1503919545889-aef636e10ad4?w=400&h=400&fit=crop",
+    "gender": "Children",
+    "sizes": ["2T", "4T", "6", "8", "10", "12"],
+    "bestSeller": false,
+    "category": "hoodies"
+  }
+]

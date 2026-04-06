@@ -1,0 +1,28 @@
+[build]
+  publish = "dist"
+  command = "npm run build:prod"
+
+[build.environment]
+  VITE_SUPABASE_URL = "https://knyvpcsbdalfdvtjaqhr.supabase.co"
+  VITE_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtueXZwY3NiZGFsZmR2dGphcWhyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDg5MjcyNTcsImV4cCI6MjA2NDUwMzI1N30.J5UIe3y3i9_x-ldTp6qkS9OdrEL86sBfRdy2SQMT7HA"
+  # Clover Production Credentials - LIVE PAYMENT PROCESSING
+  # Stripe publishable key for frontend
+  VITE_STRIPE_PUBLISHABLE_KEY = "pk_live_51RiRDZIGXKsTL02qx0I1jdHZmEaqByJNXVsfCJZM3FPxVyupmC8f7erjFNPiH8EBKWXq11IY2TYjdAhDeHDD5IYp00atVsuPZ4"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
